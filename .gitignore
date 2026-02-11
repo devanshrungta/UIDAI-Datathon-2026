@@ -1,0 +1,9 @@
+submission/
+questions_to_ask_to_data/
+src/chatgpt_prompts.md
+ideas
+src/report_chatgpt_prompt.md
+# not tracking large files as per github
+data/
+src/visualize_india.ipynb
+src/enrolment_mapped.csv
